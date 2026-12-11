@@ -1,0 +1,137 @@
+{
+  "ResNet-56": {
+    "ours": {
+      "macs_dense": 125485696,
+      "macs_nonzero": 125485696,
+      "params": 853018,
+      "params_nonzero": 850986,
+      "macs_reduction_pct": 0.0,
+      "params_reduction_pct": 0.0,
+      "mids": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ]
+    },
+    "paper": {
+      "macs": 125000000.0,
+      "params": 850000.0,
+      "macs_red": null,
+      "params_red": null
+    }
+  },
+  "ResNet-56-pruned-A": {
+    "ours": {
+      "macs_dense": 112435840,
+      "macs_nonzero": 112435840,
+      "params": 773336,
+      "params_nonzero": 771401,
+      "macs_reduction_pct": 10.399476925242535,
+      "params_reduction_pct": 9.341186235225985,
+      "mids": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        16,
+        14,
+        32,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        64,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        64
+      ]
+    },
+    "paper": {
+      "macs": 112000000.0,
+      "params": 770000.0,
+      "macs_red": 10.4,
+      "params_red": 9.4
+    }
+  },
+  "ResNet-56-pruned-B": {
+    "ours": {
+      "macs_dense": 90907264,
+      "macs_nonzero": 90907264,
+      "params": 735712,
+      "params_nonzero": 733869,
+      "macs_reduction_pct": 27.555676146546617,
+      "params_reduction_pct": 13.75187862389774,
+      "mids": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        16,
+        16,
+        32,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        32,
+        22,
+        64,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        64
+      ]
+    },
+    "paper": {
+      "macs": 90900000.0,
+      "params": 730000.0,
+      "macs_red": 27.6,
+      "params_red": 13.7
+    }
+  }
+}

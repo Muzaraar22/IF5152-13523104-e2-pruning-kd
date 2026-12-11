@@ -1,0 +1,17 @@
+# datasets, checkpoints, exported models
+data/
+checkpoints/
+onnx/
+smoke/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar.gz
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store

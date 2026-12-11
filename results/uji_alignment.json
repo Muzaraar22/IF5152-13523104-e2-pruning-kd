@@ -1,0 +1,259 @@
+{
+  "settings": {
+    "rounds": 5,
+    "iters": 20,
+    "batch": 32,
+    "threads": 1,
+    "seed": 0
+  },
+  "env": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu": "13th Gen Intel(R) Core(TM) i9-13980HX",
+    "cpu_count": 32,
+    "torch": "2.14.1+cu126",
+    "cuda_available": true,
+    "torch_cuda": "12.6",
+    "cudnn": 91002,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_mem_gb": 8.0,
+    "torchvision": "0.29.1+cu126",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "nvcc": null
+  },
+  "rows": [
+    {
+      "config": "dense (16,32,64)",
+      "widths": [
+        16,
+        32,
+        64
+      ],
+      "macs": 125485696,
+      "aligned": true,
+      "mac_cut_pct": 0.0,
+      "ORT_ENABLE_ALL_ms": 63.993349991505966,
+      "ORT_ENABLE_ALL_all_rounds": [
+        65.8894500011229,
+        63.97069999366067,
+        64.03779999527615,
+        62.80059999699006,
+        63.993349991505966
+      ],
+      "ORT_ENABLE_EXTENDED_ms": 107.39795000699814,
+      "ORT_ENABLE_EXTENDED_all_rounds": [
+        115.08225000579841,
+        107.5720500011812,
+        107.39795000699814,
+        106.2205999987782,
+        106.67200000170851
+      ],
+      "ORT_ENABLE_ALL_saving_pct": 0.0,
+      "ORT_ENABLE_EXTENDED_saving_pct": 0.0
+    },
+    {
+      "config": "(15,31,63)",
+      "widths": [
+        15,
+        31,
+        63
+      ],
+      "macs": 120896128,
+      "aligned": false,
+      "mac_cut_pct": 3.657443155911566,
+      "ORT_ENABLE_ALL_ms": 84.84854999551317,
+      "ORT_ENABLE_ALL_all_rounds": [
+        88.28850000281818,
+        84.84854999551317,
+        85.18030000414001,
+        83.45525000186171,
+        83.32059999520425
+      ],
+      "ORT_ENABLE_EXTENDED_ms": 105.83495000901166,
+      "ORT_ENABLE_EXTENDED_all_rounds": [
+        110.57655000331579,
+        108.50529999879654,
+        105.83495000901166,
+        104.14250000030734,
+        104.62175000429852
+      ],
+      "ORT_ENABLE_ALL_saving_pct": -32.58963627748099,
+      "ORT_ENABLE_EXTENDED_saving_pct": 1.4553350393416542
+    },
+    {
+      "config": "(14,28,57) ~plan A",
+      "widths": [
+        14,
+        28,
+        57
+      ],
+      "macs": 110500480,
+      "aligned": false,
+      "mac_cut_pct": 11.94177223195224,
+      "ORT_ENABLE_ALL_ms": 74.51264999690466,
+      "ORT_ENABLE_ALL_all_rounds": [
+        77.05424999585375,
+        76.22469999478199,
+        74.51264999690466,
+        73.62909999937983,
+        74.29840000258991
+      ],
+      "ORT_ENABLE_EXTENDED_ms": 97.97450000041863,
+      "ORT_ENABLE_EXTENDED_all_rounds": [
+        106.89670001011109,
+        101.13730000011856,
+        97.36855000664946,
+        97.97450000041863,
+        96.87830000621034
+      ],
+      "ORT_ENABLE_ALL_saving_pct": -16.43811428342936,
+      "ORT_ENABLE_EXTENDED_saving_pct": 8.774329496946143
+    },
+    {
+      "config": "(8,24,48)",
+      "widths": [
+        8,
+        24,
+        48
+      ],
+      "macs": 83608192,
+      "aligned": true,
+      "mac_cut_pct": 33.37233273185176,
+      "ORT_ENABLE_ALL_ms": 46.19920000550337,
+      "ORT_ENABLE_ALL_all_rounds": [
+        48.43225000513485,
+        46.50460000993917,
+        46.19920000550337,
+        45.94319999887375,
+        46.03355000290321
+      ],
+      "ORT_ENABLE_EXTENDED_ms": 80.623049994756,
+      "ORT_ENABLE_EXTENDED_all_rounds": [
+        84.59004999895114,
+        82.94619999651331,
+        80.623049994756,
+        79.5311500041862,
+        79.43204999901354
+      ],
+      "ORT_ENABLE_ALL_saving_pct": 27.806248599838057,
+      "ORT_ENABLE_EXTENDED_saving_pct": 24.930550360130212
+    },
+    {
+      "config": "(11,22,44) ~seragam 30%",
+      "widths": [
+        11,
+        22,
+        44
+      ],
+      "macs": 86409856,
+      "aligned": false,
+      "mac_cut_pct": 31.13967666880534,
+      "ORT_ENABLE_ALL_ms": 64.1950999997789,
+      "ORT_ENABLE_ALL_all_rounds": [
+        65.54935000167461,
+        64.67355001223041,
+        64.1950999997789,
+        63.85299999965355,
+        63.08589999389369
+      ],
+      "ORT_ENABLE_EXTENDED_ms": 82.16894999350188,
+      "ORT_ENABLE_EXTENDED_all_rounds": [
+        88.36195000185398,
+        82.16894999350188,
+        81.63629999762634,
+        81.02335000148742,
+        82.17590000276687
+      ],
+      "ORT_ENABLE_ALL_saving_pct": -0.31526714619520835,
+      "ORT_ENABLE_EXTENDED_saving_pct": 23.49113741170322
+    },
+    {
+      "config": "(9,17,33)",
+      "widths": [
+        9,
+        17,
+        33
+      ],
+      "macs": 67553920,
+      "aligned": false,
+      "mac_cut_pct": 46.16603951417698,
+      "ORT_ENABLE_ALL_ms": 58.57945000025211,
+      "ORT_ENABLE_ALL_all_rounds": [
+        62.559550009609666,
+        58.226799992553424,
+        58.72345000534551,
+        58.57945000025211,
+        57.839000000967644
+      ],
+      "ORT_ENABLE_EXTENDED_ms": 69.9682499980554,
+      "ORT_ENABLE_EXTENDED_all_rounds": [
+        73.89804998820182,
+        73.12584999453975,
+        69.9682499980554,
+        68.40555000962922,
+        69.87680000020191
+      ],
+      "ORT_ENABLE_ALL_saving_pct": 8.460097794493427,
+      "ORT_ENABLE_EXTENDED_saving_pct": 34.851410112114614
+    },
+    {
+      "config": "(8,16,32) ~seragam 50%",
+      "widths": [
+        8,
+        16,
+        32
+      ],
+      "macs": 62964352,
+      "aligned": true,
+      "mac_cut_pct": 49.823482670088545,
+      "ORT_ENABLE_ALL_ms": 37.79099999519531,
+      "ORT_ENABLE_ALL_all_rounds": [
+        38.558100000955164,
+        38.41380000085337,
+        37.79099999519531,
+        37.20169999724021,
+        36.762449992238544
+      ],
+      "ORT_ENABLE_EXTENDED_ms": 67.55630000407109,
+      "ORT_ENABLE_EXTENDED_all_rounds": [
+        72.06080000469228,
+        70.77369999024086,
+        67.55630000407109,
+        65.87279999803286,
+        65.98549999762326
+      ],
+      "ORT_ENABLE_ALL_saving_pct": 40.94542636037741,
+      "ORT_ENABLE_EXTENDED_saving_pct": 37.09721647417938
+    },
+    {
+      "config": "(7,15,31)",
+      "widths": [
+        7,
+        15,
+        31
+      ],
+      "macs": 58374784,
+      "aligned": false,
+      "mac_cut_pct": 53.480925826000124,
+      "ORT_ENABLE_ALL_ms": 42.952850002620835,
+      "ORT_ENABLE_ALL_all_rounds": [
+        47.44734999985667,
+        42.952850002620835,
+        43.275149997498374,
+        42.40389999904437,
+        42.77029999502702
+      ],
+      "ORT_ENABLE_EXTENDED_ms": 65.82654999510851,
+      "ORT_ENABLE_EXTENDED_all_rounds": [
+        66.88664999819594,
+        65.82654999510851,
+        65.98039999516914,
+        65.00849999429192,
+        64.03280000085942
+      ],
+      "ORT_ENABLE_ALL_saving_pct": 32.879197591121425,
+      "ORT_ENABLE_EXTENDED_saving_pct": 38.7078151949649
+    }
+  ]
+}

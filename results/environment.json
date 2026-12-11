@@ -1,0 +1,16 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13980HX",
+  "cpu_count": 32,
+  "torch": "2.14.1+cu126",
+  "cuda_available": true,
+  "torch_cuda": "12.6",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_mem_gb": 8.0,
+  "torchvision": "0.29.1+cu126",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.32.0",
+  "nvcc": null
+}

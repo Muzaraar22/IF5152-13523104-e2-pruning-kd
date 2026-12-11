@@ -1,0 +1,1142 @@
+{
+  "baseline_acc": 92.43,
+  "per_layer": [
+    {
+      "block": 0,
+      "layer_id": 2,
+      "stage": 0,
+      "ratio": 0.2,
+      "acc": 92.44,
+      "drop": -0.009999999999990905
+    },
+    {
+      "block": 0,
+      "layer_id": 2,
+      "stage": 0,
+      "ratio": 0.4,
+      "acc": 92.39,
+      "drop": 0.04000000000000625
+    },
+    {
+      "block": 0,
+      "layer_id": 2,
+      "stage": 0,
+      "ratio": 0.6,
+      "acc": 92.21,
+      "drop": 0.22000000000001307
+    },
+    {
+      "block": 0,
+      "layer_id": 2,
+      "stage": 0,
+      "ratio": 0.8,
+      "acc": 91.49,
+      "drop": 0.9400000000000119
+    },
+    {
+      "block": 0,
+      "layer_id": 2,
+      "stage": 0,
+      "ratio": 0.9,
+      "acc": 90.89,
+      "drop": 1.5400000000000063
+    },
+    {
+      "block": 1,
+      "layer_id": 4,
+      "stage": 0,
+      "ratio": 0.2,
+      "acc": 92.39,
+      "drop": 0.04000000000000625
+    },
+    {
+      "block": 1,
+      "layer_id": 4,
+      "stage": 0,
+      "ratio": 0.4,
+      "acc": 92.41,
+      "drop": 0.020000000000010232
+    },
+    {
+      "block": 1,
+      "layer_id": 4,
+      "stage": 0,
+      "ratio": 0.6,
+      "acc": 92.42,
+      "drop": 0.010000000000005116
+    },
+    {
+      "block": 1,
+      "layer_id": 4,
+      "stage": 0,
+      "ratio": 0.8,
+      "acc": 92.42,
+      "drop": 0.010000000000005116
+    },
+    {
+      "block": 1,
+      "layer_id": 4,
+      "stage": 0,
+      "ratio": 0.9,
+      "acc": 92.29,
+      "drop": 0.14000000000000057
+    },
+    {
+      "block": 2,
+      "layer_id": 6,
+      "stage": 0,
+      "ratio": 0.2,
+      "acc": 92.41,
+      "drop": 0.020000000000010232
+    },
+    {
+      "block": 2,
+      "layer_id": 6,
+      "stage": 0,
+      "ratio": 0.4,
+      "acc": 92.49,
+      "drop": -0.05999999999998806
+    },
+    {
+      "block": 2,
+      "layer_id": 6,
+      "stage": 0,
+      "ratio": 0.6,
+      "acc": 92.5,
+      "drop": -0.06999999999999318
+    },
+    {
+      "block": 2,
+      "layer_id": 6,
+      "stage": 0,
+      "ratio": 0.8,
+      "acc": 92.5,
+      "drop": -0.06999999999999318
+    },
+    {
+      "block": 2,
+      "layer_id": 6,
+      "stage": 0,
+      "ratio": 0.9,
+      "acc": 92.47,
+      "drop": -0.03999999999999204
+    },
+    {
+      "block": 3,
+      "layer_id": 8,
+      "stage": 0,
+      "ratio": 0.2,
+      "acc": 92.4,
+      "drop": 0.030000000000001137
+    },
+    {
+      "block": 3,
+      "layer_id": 8,
+      "stage": 0,
+      "ratio": 0.4,
+      "acc": 92.41,
+      "drop": 0.020000000000010232
+    },
+    {
+      "block": 3,
+      "layer_id": 8,
+      "stage": 0,
+      "ratio": 0.6,
+      "acc": 92.46,
+      "drop": -0.029999999999986926
+    },
+    {
+      "block": 3,
+      "layer_id": 8,
+      "stage": 0,
+      "ratio": 0.8,
+      "acc": 92.42,
+      "drop": 0.010000000000005116
+    },
+    {
+      "block": 3,
+      "layer_id": 8,
+      "stage": 0,
+      "ratio": 0.9,
+      "acc": 92.36,
+      "drop": 0.07000000000000739
+    },
+    {
+      "block": 4,
+      "layer_id": 10,
+      "stage": 0,
+      "ratio": 0.2,
+      "acc": 92.43,
+      "drop": 0.0
+    },
+    {
+      "block": 4,
+      "layer_id": 10,
+      "stage": 0,
+      "ratio": 0.4,
+      "acc": 92.57,
+      "drop": -0.13999999999998636
+    },
+    {
+      "block": 4,
+      "layer_id": 10,
+      "stage": 0,
+      "ratio": 0.6,
+      "acc": 92.38,
+      "drop": 0.05000000000001137
+    },
+    {
+      "block": 4,
+      "layer_id": 10,
+      "stage": 0,
+      "ratio": 0.8,
+      "acc": 92.45,
+      "drop": -0.01999999999999602
+    },
+    {
+      "block": 4,
+      "layer_id": 10,
+      "stage": 0,
+      "ratio": 0.9,
+      "acc": 92.4,
+      "drop": 0.030000000000001137
+    },
+    {
+      "block": 5,
+      "layer_id": 12,
+      "stage": 0,
+      "ratio": 0.2,
+      "acc": 92.42,
+      "drop": 0.010000000000005116
+    },
+    {
+      "block": 5,
+      "layer_id": 12,
+      "stage": 0,
+      "ratio": 0.4,
+      "acc": 92.47,
+      "drop": -0.03999999999999204
+    },
+    {
+      "block": 5,
+      "layer_id": 12,
+      "stage": 0,
+      "ratio": 0.6,
+      "acc": 92.28,
+      "drop": 0.15000000000000568
+    },
+    {
+      "block": 5,
+      "layer_id": 12,
+      "stage": 0,
+      "ratio": 0.8,
+      "acc": 92.39,
+      "drop": 0.04000000000000625
+    },
+    {
+      "block": 5,
+      "layer_id": 12,
+      "stage": 0,
+      "ratio": 0.9,
+      "acc": 92.1,
+      "drop": 0.3300000000000125
+    },
+    {
+      "block": 6,
+      "layer_id": 14,
+      "stage": 0,
+      "ratio": 0.2,
+      "acc": 92.47,
+      "drop": -0.03999999999999204
+    },
+    {
+      "block": 6,
+      "layer_id": 14,
+      "stage": 0,
+      "ratio": 0.4,
+      "acc": 92.22,
+      "drop": 0.21000000000000796
+    },
+    {
+      "block": 6,
+      "layer_id": 14,
+      "stage": 0,
+      "ratio": 0.6,
+      "acc": 91.55,
+      "drop": 0.8800000000000097
+    },
+    {
+      "block": 6,
+      "layer_id": 14,
+      "stage": 0,
+      "ratio": 0.8,
+      "acc": 90.62,
+      "drop": 1.8100000000000023
+    },
+    {
+      "block": 6,
+      "layer_id": 14,
+      "stage": 0,
+      "ratio": 0.9,
+      "acc": 84.51,
+      "drop": 7.920000000000002
+    },
+    {
+      "block": 7,
+      "layer_id": 16,
+      "stage": 0,
+      "ratio": 0.2,
+      "acc": 92.52,
+      "drop": -0.0899999999999892
+    },
+    {
+      "block": 7,
+      "layer_id": 16,
+      "stage": 0,
+      "ratio": 0.4,
+      "acc": 92.4,
+      "drop": 0.030000000000001137
+    },
+    {
+      "block": 7,
+      "layer_id": 16,
+      "stage": 0,
+      "ratio": 0.6,
+      "acc": 92.26,
+      "drop": 0.1700000000000017
+    },
+    {
+      "block": 7,
+      "layer_id": 16,
+      "stage": 0,
+      "ratio": 0.8,
+      "acc": 91.37,
+      "drop": 1.0600000000000023
+    },
+    {
+      "block": 7,
+      "layer_id": 16,
+      "stage": 0,
+      "ratio": 0.9,
+      "acc": 90.89,
+      "drop": 1.5400000000000063
+    },
+    {
+      "block": 8,
+      "layer_id": 18,
+      "stage": 0,
+      "ratio": 0.2,
+      "acc": 92.43,
+      "drop": 0.0
+    },
+    {
+      "block": 8,
+      "layer_id": 18,
+      "stage": 0,
+      "ratio": 0.4,
+      "acc": 92.41,
+      "drop": 0.020000000000010232
+    },
+    {
+      "block": 8,
+      "layer_id": 18,
+      "stage": 0,
+      "ratio": 0.6,
+      "acc": 92.41,
+      "drop": 0.020000000000010232
+    },
+    {
+      "block": 8,
+      "layer_id": 18,
+      "stage": 0,
+      "ratio": 0.8,
+      "acc": 92.31,
+      "drop": 0.12000000000000455
+    },
+    {
+      "block": 8,
+      "layer_id": 18,
+      "stage": 0,
+      "ratio": 0.9,
+      "acc": 91.82,
+      "drop": 0.6100000000000136
+    },
+    {
+      "block": 9,
+      "layer_id": 20,
+      "stage": 1,
+      "ratio": 0.2,
+      "acc": 92.6,
+      "drop": -0.1699999999999875
+    },
+    {
+      "block": 9,
+      "layer_id": 20,
+      "stage": 1,
+      "ratio": 0.4,
+      "acc": 91.99,
+      "drop": 0.44000000000001194
+    },
+    {
+      "block": 9,
+      "layer_id": 20,
+      "stage": 1,
+      "ratio": 0.6,
+      "acc": 91.02,
+      "drop": 1.4100000000000108
+    },
+    {
+      "block": 9,
+      "layer_id": 20,
+      "stage": 1,
+      "ratio": 0.8,
+      "acc": 87.64,
+      "drop": 4.790000000000006
+    },
+    {
+      "block": 9,
+      "layer_id": 20,
+      "stage": 1,
+      "ratio": 0.9,
+      "acc": 85.84,
+      "drop": 6.590000000000003
+    },
+    {
+      "block": 10,
+      "layer_id": 22,
+      "stage": 1,
+      "ratio": 0.2,
+      "acc": 92.48,
+      "drop": -0.04999999999999716
+    },
+    {
+      "block": 10,
+      "layer_id": 22,
+      "stage": 1,
+      "ratio": 0.4,
+      "acc": 92.37,
+      "drop": 0.060000000000002274
+    },
+    {
+      "block": 10,
+      "layer_id": 22,
+      "stage": 1,
+      "ratio": 0.6,
+      "acc": 92.26,
+      "drop": 0.1700000000000017
+    },
+    {
+      "block": 10,
+      "layer_id": 22,
+      "stage": 1,
+      "ratio": 0.8,
+      "acc": 92.2,
+      "drop": 0.23000000000000398
+    },
+    {
+      "block": 10,
+      "layer_id": 22,
+      "stage": 1,
+      "ratio": 0.9,
+      "acc": 91.93,
+      "drop": 0.5
+    },
+    {
+      "block": 11,
+      "layer_id": 24,
+      "stage": 1,
+      "ratio": 0.2,
+      "acc": 92.47,
+      "drop": -0.03999999999999204
+    },
+    {
+      "block": 11,
+      "layer_id": 24,
+      "stage": 1,
+      "ratio": 0.4,
+      "acc": 92.43,
+      "drop": 0.0
+    },
+    {
+      "block": 11,
+      "layer_id": 24,
+      "stage": 1,
+      "ratio": 0.6,
+      "acc": 92.45,
+      "drop": -0.01999999999999602
+    },
+    {
+      "block": 11,
+      "layer_id": 24,
+      "stage": 1,
+      "ratio": 0.8,
+      "acc": 92.48,
+      "drop": -0.04999999999999716
+    },
+    {
+      "block": 11,
+      "layer_id": 24,
+      "stage": 1,
+      "ratio": 0.9,
+      "acc": 92.53,
+      "drop": -0.09999999999999432
+    },
+    {
+      "block": 12,
+      "layer_id": 26,
+      "stage": 1,
+      "ratio": 0.2,
+      "acc": 92.34,
+      "drop": 0.09000000000000341
+    },
+    {
+      "block": 12,
+      "layer_id": 26,
+      "stage": 1,
+      "ratio": 0.4,
+      "acc": 92.48,
+      "drop": -0.04999999999999716
+    },
+    {
+      "block": 12,
+      "layer_id": 26,
+      "stage": 1,
+      "ratio": 0.6,
+      "acc": 92.38,
+      "drop": 0.05000000000001137
+    },
+    {
+      "block": 12,
+      "layer_id": 26,
+      "stage": 1,
+      "ratio": 0.8,
+      "acc": 92.29,
+      "drop": 0.14000000000000057
+    },
+    {
+      "block": 12,
+      "layer_id": 26,
+      "stage": 1,
+      "ratio": 0.9,
+      "acc": 92.22,
+      "drop": 0.21000000000000796
+    },
+    {
+      "block": 13,
+      "layer_id": 28,
+      "stage": 1,
+      "ratio": 0.2,
+      "acc": 92.43,
+      "drop": 0.0
+    },
+    {
+      "block": 13,
+      "layer_id": 28,
+      "stage": 1,
+      "ratio": 0.4,
+      "acc": 92.22,
+      "drop": 0.21000000000000796
+    },
+    {
+      "block": 13,
+      "layer_id": 28,
+      "stage": 1,
+      "ratio": 0.6,
+      "acc": 92.14,
+      "drop": 0.29000000000000625
+    },
+    {
+      "block": 13,
+      "layer_id": 28,
+      "stage": 1,
+      "ratio": 0.8,
+      "acc": 92.11,
+      "drop": 0.3200000000000074
+    },
+    {
+      "block": 13,
+      "layer_id": 28,
+      "stage": 1,
+      "ratio": 0.9,
+      "acc": 92.1,
+      "drop": 0.3300000000000125
+    },
+    {
+      "block": 14,
+      "layer_id": 30,
+      "stage": 1,
+      "ratio": 0.2,
+      "acc": 92.44,
+      "drop": -0.009999999999990905
+    },
+    {
+      "block": 14,
+      "layer_id": 30,
+      "stage": 1,
+      "ratio": 0.4,
+      "acc": 92.32,
+      "drop": 0.11000000000001364
+    },
+    {
+      "block": 14,
+      "layer_id": 30,
+      "stage": 1,
+      "ratio": 0.6,
+      "acc": 92.18,
+      "drop": 0.25
+    },
+    {
+      "block": 14,
+      "layer_id": 30,
+      "stage": 1,
+      "ratio": 0.8,
+      "acc": 92.16,
+      "drop": 0.27000000000001023
+    },
+    {
+      "block": 14,
+      "layer_id": 30,
+      "stage": 1,
+      "ratio": 0.9,
+      "acc": 92.16,
+      "drop": 0.27000000000001023
+    },
+    {
+      "block": 15,
+      "layer_id": 32,
+      "stage": 1,
+      "ratio": 0.2,
+      "acc": 92.3,
+      "drop": 0.13000000000000966
+    },
+    {
+      "block": 15,
+      "layer_id": 32,
+      "stage": 1,
+      "ratio": 0.4,
+      "acc": 92.31,
+      "drop": 0.12000000000000455
+    },
+    {
+      "block": 15,
+      "layer_id": 32,
+      "stage": 1,
+      "ratio": 0.6,
+      "acc": 91.62,
+      "drop": 0.8100000000000023
+    },
+    {
+      "block": 15,
+      "layer_id": 32,
+      "stage": 1,
+      "ratio": 0.8,
+      "acc": 90.58,
+      "drop": 1.8500000000000085
+    },
+    {
+      "block": 15,
+      "layer_id": 32,
+      "stage": 1,
+      "ratio": 0.9,
+      "acc": 90.11,
+      "drop": 2.3200000000000074
+    },
+    {
+      "block": 16,
+      "layer_id": 34,
+      "stage": 1,
+      "ratio": 0.2,
+      "acc": 92.14,
+      "drop": 0.29000000000000625
+    },
+    {
+      "block": 16,
+      "layer_id": 34,
+      "stage": 1,
+      "ratio": 0.4,
+      "acc": 92.09,
+      "drop": 0.3400000000000034
+    },
+    {
+      "block": 16,
+      "layer_id": 34,
+      "stage": 1,
+      "ratio": 0.6,
+      "acc": 91.45,
+      "drop": 0.980000000000004
+    },
+    {
+      "block": 16,
+      "layer_id": 34,
+      "stage": 1,
+      "ratio": 0.8,
+      "acc": 90.48,
+      "drop": 1.9500000000000028
+    },
+    {
+      "block": 16,
+      "layer_id": 34,
+      "stage": 1,
+      "ratio": 0.9,
+      "acc": 89.94,
+      "drop": 2.490000000000009
+    },
+    {
+      "block": 17,
+      "layer_id": 36,
+      "stage": 1,
+      "ratio": 0.2,
+      "acc": 92.16,
+      "drop": 0.27000000000001023
+    },
+    {
+      "block": 17,
+      "layer_id": 36,
+      "stage": 1,
+      "ratio": 0.4,
+      "acc": 91.87,
+      "drop": 0.5600000000000023
+    },
+    {
+      "block": 17,
+      "layer_id": 36,
+      "stage": 1,
+      "ratio": 0.6,
+      "acc": 91.26,
+      "drop": 1.1700000000000017
+    },
+    {
+      "block": 17,
+      "layer_id": 36,
+      "stage": 1,
+      "ratio": 0.8,
+      "acc": 90.96,
+      "drop": 1.470000000000013
+    },
+    {
+      "block": 17,
+      "layer_id": 36,
+      "stage": 1,
+      "ratio": 0.9,
+      "acc": 89.66,
+      "drop": 2.7700000000000102
+    },
+    {
+      "block": 18,
+      "layer_id": 38,
+      "stage": 2,
+      "ratio": 0.2,
+      "acc": 90.35,
+      "drop": 2.0800000000000125
+    },
+    {
+      "block": 18,
+      "layer_id": 38,
+      "stage": 2,
+      "ratio": 0.4,
+      "acc": 86.47,
+      "drop": 5.960000000000008
+    },
+    {
+      "block": 18,
+      "layer_id": 38,
+      "stage": 2,
+      "ratio": 0.6,
+      "acc": 79.73,
+      "drop": 12.700000000000003
+    },
+    {
+      "block": 18,
+      "layer_id": 38,
+      "stage": 2,
+      "ratio": 0.8,
+      "acc": 66.12,
+      "drop": 26.310000000000002
+    },
+    {
+      "block": 18,
+      "layer_id": 38,
+      "stage": 2,
+      "ratio": 0.9,
+      "acc": 65.97,
+      "drop": 26.460000000000008
+    },
+    {
+      "block": 19,
+      "layer_id": 40,
+      "stage": 2,
+      "ratio": 0.2,
+      "acc": 92.18,
+      "drop": 0.25
+    },
+    {
+      "block": 19,
+      "layer_id": 40,
+      "stage": 2,
+      "ratio": 0.4,
+      "acc": 91.6,
+      "drop": 0.8300000000000125
+    },
+    {
+      "block": 19,
+      "layer_id": 40,
+      "stage": 2,
+      "ratio": 0.6,
+      "acc": 90.97,
+      "drop": 1.460000000000008
+    },
+    {
+      "block": 19,
+      "layer_id": 40,
+      "stage": 2,
+      "ratio": 0.8,
+      "acc": 89.64,
+      "drop": 2.7900000000000063
+    },
+    {
+      "block": 19,
+      "layer_id": 40,
+      "stage": 2,
+      "ratio": 0.9,
+      "acc": 88.8,
+      "drop": 3.6300000000000097
+    },
+    {
+      "block": 20,
+      "layer_id": 42,
+      "stage": 2,
+      "ratio": 0.2,
+      "acc": 92.0,
+      "drop": 0.4300000000000068
+    },
+    {
+      "block": 20,
+      "layer_id": 42,
+      "stage": 2,
+      "ratio": 0.4,
+      "acc": 91.23,
+      "drop": 1.2000000000000028
+    },
+    {
+      "block": 20,
+      "layer_id": 42,
+      "stage": 2,
+      "ratio": 0.6,
+      "acc": 90.87,
+      "drop": 1.5600000000000023
+    },
+    {
+      "block": 20,
+      "layer_id": 42,
+      "stage": 2,
+      "ratio": 0.8,
+      "acc": 89.61,
+      "drop": 2.8200000000000074
+    },
+    {
+      "block": 20,
+      "layer_id": 42,
+      "stage": 2,
+      "ratio": 0.9,
+      "acc": 88.44,
+      "drop": 3.990000000000009
+    },
+    {
+      "block": 21,
+      "layer_id": 44,
+      "stage": 2,
+      "ratio": 0.2,
+      "acc": 92.17,
+      "drop": 0.2600000000000051
+    },
+    {
+      "block": 21,
+      "layer_id": 44,
+      "stage": 2,
+      "ratio": 0.4,
+      "acc": 92.07,
+      "drop": 0.36000000000001364
+    },
+    {
+      "block": 21,
+      "layer_id": 44,
+      "stage": 2,
+      "ratio": 0.6,
+      "acc": 91.47,
+      "drop": 0.960000000000008
+    },
+    {
+      "block": 21,
+      "layer_id": 44,
+      "stage": 2,
+      "ratio": 0.8,
+      "acc": 90.78,
+      "drop": 1.6500000000000057
+    },
+    {
+      "block": 21,
+      "layer_id": 44,
+      "stage": 2,
+      "ratio": 0.9,
+      "acc": 90.59,
+      "drop": 1.8400000000000034
+    },
+    {
+      "block": 22,
+      "layer_id": 46,
+      "stage": 2,
+      "ratio": 0.2,
+      "acc": 92.07,
+      "drop": 0.36000000000001364
+    },
+    {
+      "block": 22,
+      "layer_id": 46,
+      "stage": 2,
+      "ratio": 0.4,
+      "acc": 91.44,
+      "drop": 0.9900000000000091
+    },
+    {
+      "block": 22,
+      "layer_id": 46,
+      "stage": 2,
+      "ratio": 0.6,
+      "acc": 90.73,
+      "drop": 1.7000000000000028
+    },
+    {
+      "block": 22,
+      "layer_id": 46,
+      "stage": 2,
+      "ratio": 0.8,
+      "acc": 88.8,
+      "drop": 3.6300000000000097
+    },
+    {
+      "block": 22,
+      "layer_id": 46,
+      "stage": 2,
+      "ratio": 0.9,
+      "acc": 87.67,
+      "drop": 4.760000000000005
+    },
+    {
+      "block": 23,
+      "layer_id": 48,
+      "stage": 2,
+      "ratio": 0.2,
+      "acc": 92.27,
+      "drop": 0.1600000000000108
+    },
+    {
+      "block": 23,
+      "layer_id": 48,
+      "stage": 2,
+      "ratio": 0.4,
+      "acc": 92.26,
+      "drop": 0.1700000000000017
+    },
+    {
+      "block": 23,
+      "layer_id": 48,
+      "stage": 2,
+      "ratio": 0.6,
+      "acc": 91.76,
+      "drop": 0.6700000000000017
+    },
+    {
+      "block": 23,
+      "layer_id": 48,
+      "stage": 2,
+      "ratio": 0.8,
+      "acc": 91.32,
+      "drop": 1.1100000000000136
+    },
+    {
+      "block": 23,
+      "layer_id": 48,
+      "stage": 2,
+      "ratio": 0.9,
+      "acc": 90.95,
+      "drop": 1.480000000000004
+    },
+    {
+      "block": 24,
+      "layer_id": 50,
+      "stage": 2,
+      "ratio": 0.2,
+      "acc": 92.16,
+      "drop": 0.27000000000001023
+    },
+    {
+      "block": 24,
+      "layer_id": 50,
+      "stage": 2,
+      "ratio": 0.4,
+      "acc": 91.68,
+      "drop": 0.75
+    },
+    {
+      "block": 24,
+      "layer_id": 50,
+      "stage": 2,
+      "ratio": 0.6,
+      "acc": 90.8,
+      "drop": 1.6300000000000097
+    },
+    {
+      "block": 24,
+      "layer_id": 50,
+      "stage": 2,
+      "ratio": 0.8,
+      "acc": 88.42,
+      "drop": 4.010000000000005
+    },
+    {
+      "block": 24,
+      "layer_id": 50,
+      "stage": 2,
+      "ratio": 0.9,
+      "acc": 88.55,
+      "drop": 3.8800000000000097
+    },
+    {
+      "block": 25,
+      "layer_id": 52,
+      "stage": 2,
+      "ratio": 0.2,
+      "acc": 90.07,
+      "drop": 2.3600000000000136
+    },
+    {
+      "block": 25,
+      "layer_id": 52,
+      "stage": 2,
+      "ratio": 0.4,
+      "acc": 83.52,
+      "drop": 8.91000000000001
+    },
+    {
+      "block": 25,
+      "layer_id": 52,
+      "stage": 2,
+      "ratio": 0.6,
+      "acc": 75.64,
+      "drop": 16.790000000000006
+    },
+    {
+      "block": 25,
+      "layer_id": 52,
+      "stage": 2,
+      "ratio": 0.8,
+      "acc": 59.03,
+      "drop": 33.400000000000006
+    },
+    {
+      "block": 25,
+      "layer_id": 52,
+      "stage": 2,
+      "ratio": 0.9,
+      "acc": 40.07,
+      "drop": 52.36000000000001
+    },
+    {
+      "block": 26,
+      "layer_id": 54,
+      "stage": 2,
+      "ratio": 0.2,
+      "acc": 92.38,
+      "drop": 0.05000000000001137
+    },
+    {
+      "block": 26,
+      "layer_id": 54,
+      "stage": 2,
+      "ratio": 0.4,
+      "acc": 92.15,
+      "drop": 0.28000000000000114
+    },
+    {
+      "block": 26,
+      "layer_id": 54,
+      "stage": 2,
+      "ratio": 0.6,
+      "acc": 91.92,
+      "drop": 0.5100000000000051
+    },
+    {
+      "block": 26,
+      "layer_id": 54,
+      "stage": 2,
+      "ratio": 0.8,
+      "acc": 90.92,
+      "drop": 1.5100000000000051
+    },
+    {
+      "block": 26,
+      "layer_id": 54,
+      "stage": 2,
+      "ratio": 0.9,
+      "acc": 90.56,
+      "drop": 1.8700000000000045
+    }
+  ],
+  "criterion": [
+    {
+      "ratio": 0.1,
+      "l1_smallest": 89.52,
+      "l1_largest": 31.83,
+      "random_mean": 84.50333333333333,
+      "random_all": [
+        81.64,
+        85.69,
+        86.18
+      ]
+    },
+    {
+      "ratio": 0.3,
+      "l1_smallest": 65.58,
+      "l1_largest": 15.38,
+      "random_mean": 34.39,
+      "random_all": [
+        23.51,
+        54.61,
+        25.05
+      ]
+    },
+    {
+      "ratio": 0.5,
+      "l1_smallest": 34.25,
+      "l1_largest": 11.23,
+      "random_mean": 18.80666666666667,
+      "random_all": [
+        17.57,
+        15.67,
+        23.18
+      ]
+    },
+    {
+      "ratio": 0.7,
+      "l1_smallest": 14.27,
+      "l1_largest": 10.0,
+      "random_mean": 9.82,
+      "random_all": [
+        10.26,
+        10.23,
+        8.97
+      ]
+    },
+    {
+      "ratio": 0.9,
+      "l1_smallest": 9.99,
+      "l1_largest": 10.1,
+      "random_mean": 9.763333333333334,
+      "random_all": [
+        9.18,
+        9.66,
+        10.45
+      ]
+    }
+  ]
+}
