@@ -13,24 +13,21 @@
 \citation{he2016}
 \citation{hinton2015}
 \citation{pytorch}
+\citation{cifar}
 \@writefile{toc}{\contentsline {section}{\numberline {I}Pendahuluan}{1}{section.1}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {II}Ringkasan Klaim Paper}{1}{section.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {III}Lingkungan dan Analisis Celah Implementasi}{1}{section.3}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Lingkungan}{1}{subsection.3.1}\protected@file@percent }
-\citation{cifar}
 \citation{he2016}
 \citation{liu2019}
-\citation{liu2019}
-\citation{liu2019}
-\citation{he2016,liu2019}
 \citation{liu2019}
 \citation{wang2021}
 \@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Celah antara paper dan implementasi ini}}{2}{table.1}\protected@file@percent }
 \newlabel{tab:gap}{{I}{2}{Celah antara paper dan implementasi ini}{table.1}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Celah yang Paling Menentukan}{2}{subsection.3.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {IV}Hasil Replikasi}{2}{section.4}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Replikasi Tabel 1 Li dkk.: ResNet-56, CIFAR-10 (error, \%)}}{2}{table.2}\protected@file@percent }
-\newlabel{tab:rep}{{II}{2}{Replikasi Tabel 1 Li dkk.: ResNet-56, CIFAR-10 (error, \%)}{table.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Replikasi Tabel 1 Li dkk.: error test ResNet-56 CIFAR-10 (\%)}}{2}{table.2}\protected@file@percent }
+\newlabel{tab:rep}{{II}{2}{Replikasi Tabel 1 Li dkk.: error test ResNet-56 CIFAR-10 (\%)}{table.2}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {V}Studi Diagnostik dan Ablasi}{2}{section.5}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Sensitivitas Layer dan Kriteria Filter}{2}{subsection.5.1}\protected@file@percent }
 \citation{han2015}
@@ -42,16 +39,20 @@
 \newlabel{fig:acc}{{2}{3}{Akurasi test terhadap fraksi bobot conv blok yang dibuang: tanpa retrain, retrain CE, dan retrain KD (20 epoch)}{figure.2}{}}
 \@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Sweep ablasi: akurasi (\%) dan ukuran ONNX (MB)}}{3}{table.3}\protected@file@percent }
 \newlabel{tab:sweep}{{III}{3}{Sweep ablasi: akurasi (\%) dan ukuran ONNX (MB)}{table.3}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}Mengapa Percepatan Tidak Mengikuti FLOP}{3}{subsection.5.3}\protected@file@percent }
-\newlabel{sec:lat}{{\mbox  {V-C}}{3}{Mengapa Percepatan Tidak Mengikuti FLOP}{subsection.5.3}{}}
 \citation{li2017}
 \citation{ort}
 \@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Penghematan latensi terukur terhadap pengurangan MAC teoretis. Untuk unstructured, sumbu-x adalah MAC non-nol. Lingkaran penuh menandai lebar conv1 kelipatan 8 di semua stage. Belah ketupat menandai prediksi bila lebar kanal dibulatkan ke atas ke kelipatan~8. Pita abu-abu adalah rentang noise arsitektur dense.}}{4}{figure.3}\protected@file@percent }
 \newlabel{fig:lat}{{3}{4}{Penghematan latensi terukur terhadap pengurangan MAC teoretis. Untuk unstructured, sumbu-x adalah MAC non-nol. Lingkaran penuh menandai lebar conv1 kelipatan 8 di semua stage. Belah ketupat menandai prediksi bila lebar kanal dibulatkan ke atas ke kelipatan~8. Pita abu-abu adalah rentang noise arsitektur dense}{figure.3}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Penghematan latensi (\%) arsitektur structured vs.\ pengurangan MAC (\%)}}{4}{table.4}\protected@file@percent }
-\newlabel{tab:lat}{{IV}{4}{Penghematan latensi (\%) arsitektur structured vs.\ pengurangan MAC (\%)}{table.4}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {VI}Audit Penggunaan AI Coding Tool}{4}{section.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}Mengapa Percepatan Tidak Mengikuti FLOP}{4}{subsection.5.3}\protected@file@percent }
+\newlabel{sec:lat}{{\mbox  {V-C}}{4}{Mengapa Percepatan Tidak Mengikuti FLOP}{subsection.5.3}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Penghematan latensi (\%) arsitektur structured}}{4}{table.4}\protected@file@percent }
+\newlabel{tab:lat}{{IV}{4}{Penghematan latensi (\%) arsitektur structured}{table.4}{}}
 \bibcite{li2017}{1}
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces Uji alignment kanal: ORT CPU, 1 thread, batch 32, bobot acak, median 5 ronde selang-seling}}{5}{table.5}\protected@file@percent }
+\newlabel{tab:align}{{V}{5}{Uji alignment kanal: ORT CPU, 1 thread, batch 32, bobot acak, median 5 ronde selang-seling}{table.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Audit Penggunaan AI Coding Tool}{5}{section.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Keterbatasan}{5}{section.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Kesimpulan}{5}{section.8}\protected@file@percent }
 \bibcite{hinton2015}{2}
 \bibcite{han2015}{3}
 \bibcite{he2016}{4}
@@ -61,7 +62,5 @@
 \bibcite{cifar}{8}
 \bibcite{pytorch}{9}
 \bibcite{ort}{10}
-\@writefile{toc}{\contentsline {section}{\numberline {VII}Keterbatasan}{5}{section.7}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {VIII}Kesimpulan}{5}{section.8}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{Referensi}{5}{section*.1}\protected@file@percent }
-\gdef \@abspage@last{5}
+\@writefile{toc}{\contentsline {section}{Referensi}{6}{section*.1}\protected@file@percent }
+\gdef \@abspage@last{6}

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.27)  11 DEC 2026 18:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.27)  11 DEC 2026 18:40
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -489,83 +489,81 @@ Package hyperref Info: Link coloring OFF on input line 23.
 \@outlinefile=\write3
 \openout3 = `main.out'.
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 63.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 64.
 
 
 (C:\Users\Muzaraar\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 63.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 64.
 
 
 (C:\Users\Muzaraar\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
+Underfull \hbox (badness 2591) in paragraph at lines 95--96
+\T1/ptm/m/n/10 torchvi-sion 0.29.1, ONNX 1.23.2, ONNX Run-time
+ []
+
 [1{C:/Users/Muzaraar/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users
 /Muzaraar/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}
 
 
 ]
 LaTeX Font Info:    Trying to load font information for T1+pcr on input line 13
-1.
+2.
 
 (C:\Users\Muzaraar\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
 File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
 )
+Underfull \hbox (badness 1701) in paragraph at lines 139--143
+[]\T1/ptm/m/it/10 Protokol pela-po-ran. \T1/ptm/m/n/10 Cap-tion Tabel 1 pa-per 
+menye-but
+ []
+
 [2]
-<figures/fig_sensitivitas.png, id=124, 248.6088pt x 165.4983pt>
+<figures/fig_sensitivitas.png, id=118, 247.6452pt x 165.4983pt>
 File: figures/fig_sensitivitas.png Graphic file (type png)
 <use figures/fig_sensitivitas.png>
-Package pdftex.def Info: figures/fig_sensitivitas.png  used on input line 204.
-(pdftex.def)             Requested size: 252.0pt x 167.76306pt.
-<figures/fig_akurasi_vs_sparsity.png, id=129, 248.6088pt x 208.3785pt>
+Package pdftex.def Info: figures/fig_sensitivitas.png  used on input line 205.
+(pdftex.def)             Requested size: 252.0pt x 168.40955pt.
+<figures/fig_akurasi_vs_sparsity.png, id=123, 247.1634pt x 206.6922pt>
 File: figures/fig_akurasi_vs_sparsity.png Graphic file (type png)
 <use figures/fig_akurasi_vs_sparsity.png>
 Package pdftex.def Info: figures/fig_akurasi_vs_sparsity.png  used on input lin
-e 218.
-(pdftex.def)             Requested size: 252.0pt x 211.23007pt.
-<figures/fig_latensi_vs_mac.png, id=133, 505.1673pt x 187.1793pt>
+e 223.
+(pdftex.def)             Requested size: 252.0pt x 210.74124pt.
+<figures/fig_latensi_vs_mac.png, id=124, 502.9992pt x 187.1793pt>
 File: figures/fig_latensi_vs_mac.png Graphic file (type png)
 <use figures/fig_latensi_vs_mac.png>
-Package pdftex.def Info: figures/fig_latensi_vs_mac.png  used on input line 273
+Package pdftex.def Info: figures/fig_latensi_vs_mac.png  used on input line 255
 .
-(pdftex.def)             Requested size: 516.0pt x 191.20598pt.
+(pdftex.def)             Requested size: 516.0pt x 192.03996pt.
  [3 <./figures/fig_sensitivitas.png> <./figures/fig_akurasi_vs_sparsity.png>] [
 4 <./figures/fig_latensi_vs_mac.png>]
-Underfull \hbox (badness 2096) in paragraph at lines 346--349
+Underfull \hbox (badness 2096) in paragraph at lines 375--378
 []\T1/ptm/m/it/10 Bug 1 (crash, khusus Win-dows). \T1/ptm/m/n/10 Fungsi \T1/pcr
 /m/n/10 run() \T1/ptm/m/n/10 bu-
  []
 
 
-Underfull \hbox (badness 5374) in paragraph at lines 352--355
+Underfull \hbox (badness 5374) in paragraph at lines 381--384
 \T1/ptm/m/n/10 Diagnosisnya be-rasal dari trace-back yang be-rakhir di
  []
 
 
-Underfull \hbox (badness 1824) in paragraph at lines 352--355
+Underfull \hbox (badness 1824) in paragraph at lines 381--384
 \T1/pcr/m/n/10 encodings\cp1252.py\T1/ptm/m/n/10 . Per-baikan-nya adalah menam-
 
  []
 
 
-Underfull \hbox (badness 2443) in paragraph at lines 352--355
+Underfull \hbox (badness 2443) in paragraph at lines 381--384
 \T1/ptm/m/n/10 pada pe-mang-gi-lan sub-pro-cess, serta vari-abel lingkun-gan
  []
 
-
-Underfull \hbox (badness 1648) in paragraph at lines 356--362
-\T1/ptm/m/n/10 tam-pak wa-jar, dan tabel ringkasan otoma-tis mela-porkan
- []
-
-
-Underfull \hbox (badness 2495) in paragraph at lines 363--365
-[]\T1/ptm/m/it/10 API us-ang. \T1/ptm/m/n/10 AI memilih ex-porter ONNX Torch-Sc
-ript
- []
-
-
-Underfull \hbox (badness 4673) in paragraph at lines 404--406
+[5]
+Underfull \hbox (badness 4673) in paragraph at lines 433--435
 \T1/ptm/m/n/8 2025. [On-line]. Avail-able: []$https : / / onnxruntime . ai / do
 cs / performance /
  []
@@ -581,7 +579,9 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[5] (main.aux)
+[6
+
+] (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
@@ -590,13 +590,13 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 38400BA7DA3ECACD1F939F7C71D53F54;2450.
  ) 
 Here is how much of TeX's memory you used:
- 11269 strings out of 467871
- 176215 string characters out of 5416923
- 601175 words of memory out of 5000000
- 39959 multiletter control sequences out of 15000+600000
+ 11270 strings out of 467871
+ 176227 string characters out of 5416923
+ 601265 words of memory out of 5000000
+ 39960 multiletter control sequences out of 15000+600000
  741291 words of font info for 156 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,13n,79p,456b,584s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,456b,579s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Muzaraar/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
 cm/cmex10.pfb><C:/Users/Muzaraar/AppData/Local/Programs/MiKTeX/fonts/type1/publ
 ic/amsfonts/cm/cmmi10.pfb><C:/Users/Muzaraar/AppData/Local/Programs/MiKTeX/font
@@ -616,7 +616,7 @@ AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/Muzara
 ar/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Users/Mu
 zaraar/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users
 /Muzaraar/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (5 pages, 505878 bytes).
+Output written on main.pdf (6 pages, 491071 bytes).
 PDF statistics:
  243 PDF objects out of 1000 (max. 8388607)
  42 named destinations out of 1000 (max. 500000)

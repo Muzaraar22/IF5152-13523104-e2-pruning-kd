@@ -75,17 +75,6 @@ Setiap script melewati run yang hasilnya sudah ada, dan baseline bisa di-resume.
 - Total: sekitar 3 jam.
 
 **Seed dan determinisme:** semua run memakai `--seed 0`, dan urutan data serta augmentasi berasal dari generator ber-seed. Namun autotuning cuDNN dan AMP aktif secara default, sehingga training **tidak bit-deterministik**: dua run penuh dengan seed yang sama berbeda sejak epoch pertama dan berakhir dengan selisih akurasi baseline 0.56 pp. Pakai `--deterministic` di `train_baseline` dan `finetune` kalau hasil harus bit-exact (lebih lambat).
-```bash
-# baseline
-python -m src.train_baseline --tag baseline --seed 0 --deterministic
-
-# replikasi paper (contoh plan A, CE dan KD)
-python -m src.finetune --method l1_paper --plan A --epochs 40 --tag resnet56_prunedA --seed 0 --deterministic
-python -m src.finetune --method l1_paper --plan A --epochs 40 --kd --tag resnet56_prunedA_kd --seed 0 --deterministic
-
-# sweep (contoh structured 50%)
-python -m src.finetune --method l1_uniform --ratio 0.5 --epochs 20 --tag l1_uniform_0.5 --seed 0 --deterministic
-```
 
 **Checkpoint** di-ignore oleh git karena ukurannya besar.
 
@@ -96,7 +85,7 @@ python -m src.finetune --method l1_uniform --ratio 0.5 --epochs 20 --tag l1_unif
 | Hal | Paper | Repo ini |
 |---|---|---|
 | Framework | Torch7 (Lua) | PyTorch 2.14.1, training pakai AMP fp16, evaluasi/benchmark fp32 |
-| Shortcut ResNet-56 | tidak disebut eksplisit | opsi A (identitas + zero-pad), tanpa parameter. Hasilnya 0.85M param, sama dengan Tabel 1 |
+| Shortcut ResNet-56 | identitas + zero padding (Sec. 4.2) | sama (opsi A), tanpa parameter. Hasilnya 0.85M param, sama dengan Tabel 1 |
 | Resep baseline | "mengikuti ResNet (He dkk.)" | SGD m=0.9, wd=1e-4, bs 128, lr 0.1, ÷10 di epoch 82/123, 164 epoch |
 | Augmentasi / normalisasi | He dkk.: crop pad-4, flip, pengurangan mean per piksel | crop pad-4 + flip (di GPU), normalisasi mean/std per kanal |
 | Retraining | lr konstan 0.001, 40 epoch | sama, **momentum 0.9 dan wd 1e-4 diasumsikan** (tidak disebut paper) |
@@ -108,6 +97,7 @@ python -m src.finetune --method l1_uniform --ratio 0.5 --epochs 20 --tag l1_unif
 | KD (tidak ada di Li dkk.) | - | teacher = baseline utuh, T = 4, α = 0.9, loss = α·T²·KL + (1-α)·CE |
 | Unstructured | - | global magnitude pruning pada 54 conv blok, stem & FC tetap dense |
 | Sensitivitas | di validation set | di test set (CIFAR-10 tidak punya validation), tidak dipakai untuk memilih apa pun |
+| Akurasi yang dilaporkan | terbaik selama retraining (caption Tabel 1) | epoch terakhir (epoch terbaik hanya sebagai pembanding) |
 
 ---
 
